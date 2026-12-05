@@ -57,7 +57,12 @@ I created scatter plots to visualise the relationship between the two measuremen
 The results show a very strong positive correlation for the complete dataset, but the correlation is different within each species.Versicolor has the strongest correlation between the individual species, while Setosa and Virginica have weaker correlations.
 
 #### Problem 3: 
+In this problem, I've investigated the differences in petal length and petal width between the three Iris species. I performed independent samples t-tests using scipy.stats.ttest_ind for each pair flowers.For each comparison, I stated the null and alternative hypotheses, calculated the t-statistic p-value, and used a significance level of 0.05.The results were presented in tables and showed significant differences in petal length and petal width between each pair of species.
 
 #### Problem 4: 
+In this problem, I've used one-way ANOVA to investigate differences in petal length and petal width between the species.
+I used scipy.stats.f_oneway to compare the three species, calculated the F-statistic, p-value, and same significance as above.
+I've also investigated Type I errors, ran 10,000 simulations for a single t-test and another 10,000 simulations for three pairwise t-tests. Finally, I compared the results from the t-tests and ANOVA and explained why ANOVA is generally preferable when comparing more groups.
+
 ** End **
 
