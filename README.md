@@ -1,5 +1,6 @@
 # Assesment Submission Applied Statitics
-**Author:**Vanessa de Oliveira Lyra 
+
+Author:Vanessa de Oliveira Lyra 
 
 ## Table of Contents
  - [Project Purpose](#project-purpose)
@@ -47,14 +48,14 @@ Start Jupyter Notebook:
 
 ## Implementations
 
-#### Problem 1 Exploring Petal Length: 
+#### Problem 1: 
 In this problem I investigate the distribution of petal lengths in the Iris dataset. I created a histogram showing the petal lengths of all 150 flowers, with a normal distribution using the mean and standard deviation calculated from the data.
 I also created separate histograms with normal distribution curves for Setosa, Versicolor and Virginica.
 The mean and standard deviation were calculated for the dataset and each species.
 I've compared the results and discussed if a normal distribution was suitable or not for the dataset and for each species.
 
 
-#### Problem 2 Correlation Between Petal Length and Petal Width: 
+#### Problem 2: 
 In Problem 2 I investigate the relationship between petal length and petal width in the dataset.I calculated the Pearson correlation coefficient for all 150 samples and for each species.
 I created scatter plots to visualise the relationship between the two measurements, with fitted straight lines using NumPy.
 The results show a very strong positive correlation for the complete dataset, but the correlation is different within each species.Versicolor has the strongest correlation between the individual species, while Setosa and Virginica have weaker correlations.
